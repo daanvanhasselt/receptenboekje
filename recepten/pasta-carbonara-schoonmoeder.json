@@ -1,0 +1,26 @@
+{
+  "titel": "Pasta Carbonara zonder rauw ei",
+  "beschrijving": "Romige carbonara-variant van schoonmoeder, zonder rauw ei. De romigheid komt van kookroom en parmezaan, met tomaatjes en bleekselderij gebakken in het guanciale-vet. Hoeveelheden zijn een schatting; pas naar smaak aan.",
+  "bron": "schoonmoeder",
+  "personen": 4,
+  "tags": ["pasta", "italiaans"],
+  "ingredienten": [
+    { "id": "pasta", "naam": "pasta", "hoeveelheid": 400, "eenheid": "g", "schaling": "lineair", "categorie": "pasta-rijst-en-granen", "notitie": "bijv. spaghetti of penne" },
+    { "id": "guanciale", "naam": "guanciale", "hoeveelheid": 150, "eenheid": "g", "schaling": "lineair", "categorie": "vlees-en-vis", "notitie": "in blokjes of reepjes; anders pancetta of spekjes" },
+    { "id": "cherrytomaatjes", "naam": "cherrytomaatje", "meervoud": "cherrytomaatjes", "hoeveelheid": 250, "eenheid": "g", "schaling": "lineair", "categorie": "groente-en-fruit", "notitie": "gehalveerd" },
+    { "id": "bleekselderij", "naam": "bleekselderij", "hoeveelheid": 2, "eenheid": "stengel", "schaling": "lineair", "categorie": "groente-en-fruit", "notitie": "in kleine boogjes gesneden" },
+    { "id": "kookroom", "naam": "kookroom", "hoeveelheid": 200, "eenheid": "ml", "schaling": "lineair", "categorie": "zuivel-en-eieren" },
+    { "id": "parmezaan", "naam": "parmezaanse kaas", "hoeveelheid": 75, "eenheid": "g", "schaling": "lineair", "categorie": "kaas", "notitie": "fijn geraspt" },
+    { "id": "peper", "naam": "zwarte peper", "hoeveelheid": 1, "eenheid": "tl", "schaling": "vast", "categorie": "kruiden-en-specerijen", "notitie": "versgemalen, royaal" },
+    { "id": "zout", "naam": "zout", "schaling": "vast", "categorie": "kruiden-en-specerijen", "notitie": "voor het pastawater" }
+  ],
+  "stappen": [
+    { "tekst": "Breng een ruime pan water met {zout} aan de kook voor {pasta}. Bewaar straks een scheut pastawater voordat je afgiet.", "duur": 2, "vereist": { "apparaat": "pan-water" } },
+    { "tekst": "Bak {guanciale} uit in een koekenpan tot knapperig. Haal de guanciale eruit en houd apart; laat het vet in de pan.", "duur": 8 },
+    { "tekst": "Bak {cherrytomaatjes} en {bleekselderij} in het achtergebleven guanciale-vet tot ze zacht worden.", "duur": 6 },
+    { "tekst": "Kook ondertussen {pasta} beetgaar volgens de aanwijzingen op het pak. Schep er vlak voor het afgieten een scheut kookwater uit.", "duur": 9, "vereist": { "apparaat": "pan-water" } },
+    { "tekst": "Doe de uitgelekte pasta bij de tomaat en bleekselderij in de pan.", "duur": 1 },
+    { "tekst": "Voeg {parmezaan} en {kookroom} toe en roer door. Doe de guanciale terug in de pan en voeg een scheut pastawater toe tot een gladde, romige saus.", "duur": 3 },
+    { "tekst": "Serveer met extra {parmezaan} en flink versgemalen {peper}.", "duur": 1 }
+  ]
+}
