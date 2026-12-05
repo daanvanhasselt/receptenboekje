@@ -1,0 +1,24 @@
+{
+  "titel": "Tomatensalade",
+  "beschrijving": "Frisse salade met groene asperges, cherrytomaten en tomaten, oregano en zwarte olijven, afgemaakt met een dressing van olijfolie en balsamicoazijn. Voorgerecht uit eigen receptenboekje.",
+  "foto": "tomatensalade.jpg",
+  "personen": 4,
+  "tags": ["voorgerecht", "salade", "koken"],
+  "ingredienten": [
+    { "id": "asperges", "naam": "groene asperge", "meervoud": "groene asperges", "hoeveelheid": 8, "eenheid": "stuk", "schaling": "stuks", "categorie": "groente-en-fruit" },
+    { "id": "cherrytomaten", "naam": "cherrytomaat", "meervoud": "cherrytomaten", "hoeveelheid": 20, "eenheid": "stuk", "schaling": "stuks", "categorie": "groente-en-fruit", "notitie": "gehalveerd" },
+    { "id": "tomaten", "naam": "tomaat", "meervoud": "tomaten", "hoeveelheid": 4, "eenheid": "stuk", "schaling": "stuks", "categorie": "groente-en-fruit", "notitie": "in parten" },
+    { "id": "oregano", "naam": "verse oregano", "hoeveelheid": 30, "eenheid": "g", "schaling": "lineair", "categorie": "kruiden-en-specerijen", "notitie": "fijngesneden" },
+    { "id": "bosui", "naam": "bosui", "hoeveelheid": 1.5, "eenheid": "stuk", "schaling": "stuks", "categorie": "groente-en-fruit", "notitie": "in dunne ringen" },
+    { "id": "olijven", "naam": "zwarte olijven", "hoeveelheid": 30, "eenheid": "g", "schaling": "lineair", "categorie": "conserven-en-potten", "notitie": "zonder pit" },
+    { "id": "olijfolie", "naam": "olijfolie", "hoeveelheid": 8, "eenheid": "el", "schaling": "lineair", "categorie": "olie-en-sauzen" },
+    { "id": "balsamicoazijn", "naam": "balsamicoazijn", "hoeveelheid": 2, "eenheid": "el", "schaling": "lineair", "categorie": "olie-en-sauzen" },
+    { "id": "zout", "naam": "zout", "hoeveelheid": 1, "eenheid": "snuf", "schaling": "vast", "categorie": "kruiden-en-specerijen" },
+    { "id": "peper", "naam": "peper", "hoeveelheid": 1, "eenheid": "snuf", "schaling": "vast", "categorie": "kruiden-en-specerijen" }
+  ],
+  "stappen": [
+    { "tekst": "Snijd 1-2 cm van de onderkant van de {asperges}. Breng gezouten water in een pan aan de kook en kook de asperges in 3 tot 4 minuten gaar. Spoel de asperges direct af onder koud stromend water. Snijd in stukken.", "duur": 6, "wachttijd": 4 },
+    { "tekst": "Meng de asperges in een kom met de {cherrytomaten}, {tomaten}, {oregano}, {bosui} en {olijven}.", "duur": 5 },
+    { "tekst": "Klop een dressing van de {olijfolie} en {balsamicoazijn} en breng op smaak met {zout} en {peper}. Schep de dressing door de salade en verdeel over de borden.", "duur": 4 }
+  ]
+}

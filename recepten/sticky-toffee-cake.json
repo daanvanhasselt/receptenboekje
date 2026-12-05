@@ -1,0 +1,28 @@
+{
+  "titel": "Sticky Toffee Cake",
+  "beschrijving": "Plakkerige dadelcake met een rijke toffeesaus van bruine basterdsuiker, boter en slagroom. Lekker met vanille-ijs. Uit eigen receptenboekje.",
+  "foto": "sticky-toffee-cake.jpg",
+  "personen": 8,
+  "tags": ["oven", "bakken", "zoet", "toetje"],
+  "ingredienten": [
+    { "id": "dadelpasta", "naam": "dadelpasta", "hoeveelheid": 250, "eenheid": "g", "schaling": "lineair", "categorie": "overig" },
+    { "id": "water", "naam": "water", "hoeveelheid": 250, "eenheid": "ml", "schaling": "lineair", "categorie": "overig" },
+    { "id": "baksoda", "naam": "baksoda", "hoeveelheid": 1, "eenheid": "tl", "schaling": "vast", "categorie": "brood-en-bakkerij" },
+    { "id": "boter-cake", "naam": "boter", "hoeveelheid": 45, "eenheid": "g", "schaling": "lineair", "categorie": "zuivel-en-eieren", "notitie": "op kamertemperatuur, plus extra om in te vetten" },
+    { "id": "suiker", "naam": "suiker", "hoeveelheid": 160, "eenheid": "g", "schaling": "lineair", "categorie": "overig" },
+    { "id": "eieren", "naam": "ei", "meervoud": "eieren", "hoeveelheid": 2, "eenheid": "stuk", "schaling": "stuks", "categorie": "zuivel-en-eieren", "notitie": "klein" },
+    { "id": "bakmeel", "naam": "zelfrijzend bakmeel", "hoeveelheid": 205, "eenheid": "g", "schaling": "lineair", "categorie": "brood-en-bakkerij" },
+    { "id": "basterdsuiker", "naam": "bruine basterdsuiker", "hoeveelheid": 600, "eenheid": "g", "schaling": "lineair", "categorie": "overig", "notitie": "voor de saus" },
+    { "id": "boter-saus", "naam": "boter", "hoeveelheid": 125, "eenheid": "g", "schaling": "lineair", "categorie": "zuivel-en-eieren", "notitie": "in blokjes, voor de saus" },
+    { "id": "slagroom", "naam": "ongezoete slagroom", "hoeveelheid": 200, "eenheid": "ml", "schaling": "lineair", "categorie": "zuivel-en-eieren", "notitie": "voor de saus" }
+  ],
+  "stappen": [
+    { "tekst": "Verwarm de oven voor tot 170 °C.", "duur": 1, "vereist": { "apparaat": "oven", "temperatuur": 170 } },
+    { "tekst": "Breng de {dadelpasta} met {water} aan de kook en roer tot een glad mengsel ontstaat. Voeg de {baksoda} toe en roer goed door met een garde.", "duur": 5 },
+    { "tekst": "Klop de {boter-cake} en {suiker} met de mixer in ongeveer 5 minuten luchtig. Voeg de {eieren} toe en klop nog ongeveer 2 minuten. Voeg het {bakmeel} toe en mix kort door. Voeg het dadelmengsel toe en meng tot een glad beslag.", "duur": 8 },
+    { "tekst": "Vet de ovenschaal in met boter en schenk het beslag erin. Bak de cake 40 minuten in de oven.", "duur": 2, "wachttijd": 40, "vereist": { "apparaat": "oven", "temperatuur": 170 } },
+    { "tekst": "Maak intussen de saus. Doe de {basterdsuiker}, {boter-saus} en {slagroom} in een pan en breng langzaam aan de kook. Roer af en toe met een garde. Laat ongeveer 5 minuten zachtjes koken en haal van het vuur.", "duur": 8 },
+    { "tekst": "Schenk een dun laagje van de saus over de cake zodra deze 40 minuten in de oven heeft gestaan. Bak de cake nog 5 minuten.", "duur": 2, "wachttijd": 5, "vereist": { "apparaat": "oven", "temperatuur": 170 } },
+    { "tekst": "Laat iets afkoelen en snijd in 8 stukken. Serveer met de overige saus. Lekker met vanille-ijs.", "duur": 5 }
+  ]
+}

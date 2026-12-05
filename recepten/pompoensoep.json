@@ -1,0 +1,28 @@
+{
+  "titel": "Pompoensoep",
+  "beschrijving": "Romige soep van geroosterde hokkaido-pompoen met knoflook, chili en tijm, afgemaakt met crème fraîche en geroosterd amandelschaafsel. Uit eigen receptenboekje.",
+  "foto": "pompoensoep.jpg",
+  "personen": 6,
+  "tags": ["soep", "oven", "koken", "vegetarisch"],
+  "ingredienten": [
+    { "id": "amandelschaafsel", "naam": "amandelschaafsel", "hoeveelheid": 50, "eenheid": "g", "schaling": "lineair", "categorie": "overig" },
+    { "id": "pompoen", "naam": "hokkaido-pompoen", "hoeveelheid": 1, "eenheid": "stuk", "schaling": "stuks", "categorie": "groente-en-fruit", "notitie": "van ca. 1,2 kg" },
+    { "id": "olijfolie", "naam": "olijfolie", "hoeveelheid": 60, "eenheid": "ml", "schaling": "lineair", "categorie": "olie-en-sauzen" },
+    { "id": "ui", "naam": "ui", "hoeveelheid": 100, "eenheid": "g", "schaling": "lineair", "categorie": "groente-en-fruit", "notitie": "grof gesneden" },
+    { "id": "knoflook", "naam": "teen knoflook", "meervoud": "tenen knoflook", "hoeveelheid": 4, "eenheid": "stuk", "schaling": "stuks", "categorie": "groente-en-fruit", "notitie": "gepeld" },
+    { "id": "chilivlokken", "naam": "chilivlokken", "hoeveelheid": 0.75, "eenheid": "tl", "schaling": "vast", "categorie": "kruiden-en-specerijen" },
+    { "id": "tijm", "naam": "tijm", "hoeveelheid": 10, "eenheid": "g", "schaling": "lineair", "categorie": "kruiden-en-specerijen", "notitie": "takjes" },
+    { "id": "water", "naam": "water", "hoeveelheid": 1, "eenheid": "l", "schaling": "lineair", "categorie": "overig" },
+    { "id": "cremefraiche", "naam": "crème fraîche", "hoeveelheid": 6, "eenheid": "el", "schaling": "lineair", "categorie": "zuivel-en-eieren" },
+    { "id": "zout", "naam": "zout", "hoeveelheid": 1, "eenheid": "snuf", "schaling": "vast", "categorie": "kruiden-en-specerijen" }
+  ],
+  "stappen": [
+    { "tekst": "Verwarm de oven voor tot 180 °C.", "duur": 1, "vereist": { "apparaat": "oven", "temperatuur": 180 } },
+    { "tekst": "Rooster het {amandelschaafsel} in een ovenschaal in 10 tot 15 minuten goudbruin en zet apart.", "duur": 2, "wachttijd": 15, "vereist": { "apparaat": "oven", "temperatuur": 180 } },
+    { "tekst": "Verwijder de uiteinden van de {pompoen} en snijd hem doormidden. Verwijder met een lepel de zaden en draden, maar laat de schil zitten. Snijd de pompoen in grove stukken.", "duur": 10 },
+    { "tekst": "Verhit de {olijfolie} in een soeppan en bak de pompoen, {ui}, {knoflook} en {chilivlokken} een paar minuten aan. Bind de {tijm} met keukentouw aan elkaar en voeg toe, samen met het {water}. Breng de soep aan de kook, draai het vuur laag en laat ca. 2 uur koken.", "duur": 8, "wachttijd": 120 },
+    { "tekst": "Haal de pan van het vuur en haal het bosje tijm uit de soep.", "duur": 1 },
+    { "tekst": "Pureer de soep met de staafmixer glad en breng op smaak met {zout}.", "duur": 3 },
+    { "tekst": "Verdeel de soep over de kommen, schep er een lepel {cremefraiche} op en verkruimel het amandelschaafsel erover.", "duur": 3 }
+  ]
+}
